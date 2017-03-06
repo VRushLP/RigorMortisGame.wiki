@@ -2,7 +2,7 @@
 
 ## Level transitions to castle level
 - Long hallway, background (blocks too?) fade to black while Knight continues to move instead of snapping to new level
--- Yoshi's island style transitions (see https://www.youtube.com/watch?v=vH9UIBK07OQ for an example)
+- Yoshi's island style transitions (see https://www.youtube.com/watch?v=vH9UIBK07OQ for an example)
 
 ## Archer
 - Elite archer, some small graphical change to differentiate
